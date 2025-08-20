@@ -1,0 +1,12 @@
+unicorn_models:
+  outputs:
+    dev:
+      dbname: example
+      host: postgres
+      pass: example
+      port: 5432
+      schema: public
+      threads: 1
+      type: postgres
+      user: example
+  target: dev
